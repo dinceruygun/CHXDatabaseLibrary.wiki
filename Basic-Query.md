@@ -25,6 +25,7 @@
 * **Type**
 
 * **AddGeometry**
+   
    Geometry data is added to the query result
 
 * **Field**
