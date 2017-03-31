@@ -1,5 +1,5 @@
 **Getting started**
-* [Submit Bug Reports](Submit-Bug-Reports)
+* [Home Page](Home)
 
 **Settings**
 * [Add Database](Add-Database)
