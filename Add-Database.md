@@ -1,18 +1,13 @@
 * **URL**
 
-http://127.0.0.1:1453/api/settings/adddatabase
-
-
-
+   http://127.0.0.1:1453/api/settings/adddatabase
 
 * **Method:**
   
-`POST`
+   `POST`
   
 
-
-
-* **Data Params**
+* **Data**
 
 ```json
 {
@@ -28,9 +23,4 @@ http://127.0.0.1:1453/api/settings/adddatabase
 }
 ```
 
-
-
-
-http://127.0.0.1:1453/api/settings/deletedatabase
-
-http://127.0.0.1:1453/api/settings/getalldatabase
+* **Success Response**
