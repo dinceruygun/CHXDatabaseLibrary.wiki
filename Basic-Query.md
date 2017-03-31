@@ -1,4 +1,4 @@
-```jSon
+```json
 {
   "server": "openstreet",
   "schema": "public",
