@@ -32,4 +32,6 @@
 
 * **Field**
 
+   The fields to be displayed in the query result are specified
+
 * **Find**
