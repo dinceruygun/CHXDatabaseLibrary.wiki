@@ -1,4 +1,4 @@
-http://192.168.2.126:1453/api/settings/adddatabase
+http://127.0.0.1:1453/api/settings/adddatabase
 
 ```json
 {
@@ -14,5 +14,5 @@ http://192.168.2.126:1453/api/settings/adddatabase
 }
 ```
 
-http://192.168.2.126:1453/api/settings/deletedatabase
-http://192.168.2.126:1453/api/settings/getalldatabase
+http://127.0.0.1:1453/api/settings/deletedatabase
+http://127.0.0.1:1453/api/settings/getalldatabase
