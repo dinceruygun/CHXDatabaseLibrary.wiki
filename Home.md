@@ -1,2 +1,2 @@
 Home page
---version--
+|version| Manual
