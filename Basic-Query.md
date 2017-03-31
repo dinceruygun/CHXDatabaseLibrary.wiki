@@ -68,7 +68,7 @@ Additional Criteria
 {
   "server": "test",
   "schema": "public",
-  `"countonly": true`
+  **"countonly": true**,
   "query": {
     "tablename": {
       "type": "table",
