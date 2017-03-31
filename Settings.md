@@ -1,6 +1,6 @@
 http://192.168.2.126:1453/api/settings/adddatabase
 
-``
+```json
 {
   "name": "test",
   "type" : "PostgreSql",
@@ -12,7 +12,7 @@ http://192.168.2.126:1453/api/settings/adddatabase
     "Password": "****"
   }
 }
-``
+```
 
 http://192.168.2.126:1453/api/settings/deletedatabase
 http://192.168.2.126:1453/api/settings/getalldatabase
