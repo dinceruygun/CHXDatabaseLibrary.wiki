@@ -26,6 +26,10 @@
 Query
 --------
 
+* **Tablename**
+
+   The table name to be queried is specified
+
 * **Type**
 
    `table` Used to search the table in the database
@@ -44,3 +48,12 @@ Query
 
 Additional Criteria
 --------
+* **Alias**
+
+Alias can be defined instead of column names
+
+`
+"field": [
+  "column => alias"
+]
+`
