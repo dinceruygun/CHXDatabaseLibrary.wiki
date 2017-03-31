@@ -5,3 +5,7 @@
 * [Add Database](Add-Database)
 * [Delete Database](Delete-Database)
 * [Get All Database](Gel-All-Database)
+
+
+**Query**
+* [Basic Query](Basic-Query)
