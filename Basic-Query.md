@@ -50,7 +50,7 @@ Additional Criteria
 --------
 * **Alias**
 
-Alias can be defined instead of column names
+   Alias can be defined instead of column names
 
 `
 "field": [
@@ -60,6 +60,6 @@ Alias can be defined instead of column names
 
 * **Count**
 
-Only the number of records is displayed as the result of the query
+   Only the number of records is displayed as the result of the query
 
 `"countonly": true`
