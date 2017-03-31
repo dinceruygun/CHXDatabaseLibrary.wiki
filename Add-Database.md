@@ -24,3 +24,6 @@
 ```
 
 * **Success Response**
+```json
+{"elapsed":"00:00:00.4210996","data":"test"}
+```
