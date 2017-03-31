@@ -57,3 +57,9 @@ Alias can be defined instead of column names
   "column => alias"
 ]
 `
+
+* **Count**
+
+Only the number of records is displayed as the result of the query
+
+`"countonly": true`
