@@ -3,9 +3,8 @@
 * [List of MongoDB supported projects](Choose-A-Project)
 * [Choose a JIRA Ticket](Choose-A-Jira-Ticket)
 
-**Building**
-* [Building the Server](Build-Mongodb-From-Source)
-* [Building the Tools](Build-Tools-From-Source)
+**Settings**
+* [Add Database](Add-Database)
 
 **Testing**
 * [Running Tests](Test-The-Mongodb-Server)
