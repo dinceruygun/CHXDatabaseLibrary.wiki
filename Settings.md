@@ -15,4 +15,5 @@ http://127.0.0.1:1453/api/settings/adddatabase
 ```
 
 http://127.0.0.1:1453/api/settings/deletedatabase
+
 http://127.0.0.1:1453/api/settings/getalldatabase
