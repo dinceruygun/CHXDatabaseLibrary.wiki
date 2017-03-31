@@ -1,9 +1,9 @@
 ```json
 {
-  "server": "openstreet",
+  "server": "test",
   "schema": "public",
   "query": {
-    "yollar": {
+    "tablename": {
       "type": "table",
       "addgeometry": true,
       "field": [
@@ -37,3 +37,5 @@
    The fields to be displayed in the query result are specified
 
 * **Find**
+
+  Define query criteria
