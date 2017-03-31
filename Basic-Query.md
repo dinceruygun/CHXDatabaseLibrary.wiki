@@ -63,3 +63,27 @@ Additional Criteria
    Only the number of records is displayed as the result of the query
 
    `"countonly": true`
+
+```json
+{
+  "server": "test",
+  "schema": "public",
+  `"countonly": true`
+  "query": {
+    "tablename": {
+      "type": "table",
+      "addgeometry": true,
+      "field": [
+        "objectid",
+        "name",
+        "ref"
+      ],
+      "find": [
+        {
+          "ref": "D550"
+        }
+      ]
+    }
+  }
+}
+```
