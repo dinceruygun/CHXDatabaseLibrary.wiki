@@ -4,7 +4,7 @@
 
 * **Method:**
   
-   `POST`
+   `PUT`
   
 
 * **Data**
