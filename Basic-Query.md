@@ -24,6 +24,8 @@
 
 * **Type**
 
+   `table` Used to search the table in the database
+
 * **AddGeometry**
    
    Geometry data is added to the query result
