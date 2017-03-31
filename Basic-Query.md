@@ -52,14 +52,14 @@ Additional Criteria
 
    Alias can be defined instead of column names
 
-`
-"field": [
-  "column => alias"
-]
-`
+   `
+   "field": [
+     "column => alias"
+   ]
+   `
 
 * **Count**
 
    Only the number of records is displayed as the result of the query
 
-`"countonly": true`
+   `"countonly": true`
