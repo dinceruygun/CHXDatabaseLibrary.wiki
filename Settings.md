@@ -1,5 +1,5 @@
 http://192.168.2.126:1453/api/settings/adddatabase
-`{
+> {
   "name": "test",
   "type" : "PostgreSql",
   "parameters" : {
@@ -9,7 +9,7 @@ http://192.168.2.126:1453/api/settings/adddatabase
     "User Id": "postgres",
     "Password": "****"
   }
-}`
+}
 
 
 http://192.168.2.126:1453/api/settings/deletedatabase
