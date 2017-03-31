@@ -3,10 +3,13 @@
 http://127.0.0.1:1453/api/settings/adddatabase
 
 
+
 * **Method:**
   
 `POST`
   
+
+
 * **Data Params**
 
 ```json
