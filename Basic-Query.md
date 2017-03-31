@@ -87,3 +87,8 @@ Additional Criteria
   }
 }
 ```
+
+
+* **Limit**
+
+   `"limit": 10`
