@@ -92,3 +92,27 @@ Additional Criteria
 * **Limit**
 
    `"limit": 10`
+
+```json
+{
+  "server": "test",
+  "schema": "public",
+  "limit": 10,
+  "query": {
+    "tablename": {
+      "type": "table",
+      "addgeometry": true,
+      "field": [
+        "objectid",
+        "name",
+        "ref"
+      ],
+      "find": [
+        {
+          "ref": "D550"
+        }
+      ]
+    }
+  }
+}
+```
