@@ -1,3 +1,4 @@
+```json
 {
   "server": "test",
   "schema": "public",
@@ -25,3 +26,4 @@
     }
   }
 }
+```
