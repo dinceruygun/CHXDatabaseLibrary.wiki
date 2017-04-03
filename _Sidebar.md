@@ -13,3 +13,4 @@
 
 **Geo Queries**
 * [Intersect](Intersect)
+* [Distance](Distance)
