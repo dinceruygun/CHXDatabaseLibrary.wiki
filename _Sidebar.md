@@ -10,3 +10,6 @@
 **Query**
 * [Basic Query](Basic-Query)
 * [Join](Join)
+
+**Geo Queries**
+* [Intersect](Intersect)
