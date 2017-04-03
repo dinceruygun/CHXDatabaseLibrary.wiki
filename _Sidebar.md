@@ -1,6 +1,9 @@
 **Getting started**
 * [Home Page](Home)
 
+**Installation**
+* [Authentication](Authentication)
+
 **Settings**
 * [Add Database](Add-Database)
 * [Delete Database](Delete-Database)
