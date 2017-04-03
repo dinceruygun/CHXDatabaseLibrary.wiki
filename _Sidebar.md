@@ -11,6 +11,6 @@
 * [Basic Query](Basic-Query)
 * [Join](Join)
 
-**Geo Queries**
+**Spatial Queries**
 * [Intersect](Intersect)
 * [Distance](Distance)
