@@ -9,4 +9,4 @@
 
 **Query**
 * [Basic Query](Basic-Query)
-* [Jaoin](Join)
+* [Join](Join)
