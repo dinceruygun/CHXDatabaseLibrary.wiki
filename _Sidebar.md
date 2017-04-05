@@ -13,6 +13,7 @@
 **Query**
 * [Basic Query](Basic-Query)
 * [Join](Join)
+* [Model Query](Model-Query)
 
 **Spatial Queries**
 * [Intersect](Intersect)
