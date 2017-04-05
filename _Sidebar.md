@@ -17,3 +17,6 @@
 **Spatial Queries**
 * [Intersect](Intersect)
 * [Distance](Distance)
+
+**Model**
+* [Add Model](Add-Model)
